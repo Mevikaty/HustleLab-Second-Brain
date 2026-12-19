@@ -1,0 +1,205 @@
+<resources>
+    <string name="app_name">HustleLab Second Brain</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Vault</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_assistant">AI Ask</string>
+    <string name="nav_graph">Graph</string>
+    <string name="cd_settings">Privacy and settings</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_new_note">New note</string>
+
+    <!-- Badges -->
+    <string name="badge_offline_private">Offline · Local Only</string>
+    <string name="badge_cloud_optin">Gemini Opt-in Active</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Second Brain</string>
+    <string name="dashboard_subtitle">Private encrypted knowledge vault</string>
+    <string name="dashboard_hero_tagline">Organize notes, connect ideas, and query verified local sources.</string>
+    <string name="stat_notes">Notes</string>
+    <string name="stat_docs">Documents</string>
+    <string name="stat_links">Links</string>
+    <string name="stat_chunks">Indexed</string>
+    <string name="action_new_note">New note</string>
+    <string name="action_import_file">Import file</string>
+    <string name="action_upload_pdf">Upload PDF</string>
+    <string name="action_upload_photo">Upload photo</string>
+    <string name="action_attach_photo">Attach photo</string>
+    <string name="action_import_archive">Folder archive</string>
+    <string name="action_ask_ai">Ask vault</string>
+    <string name="section_recent">Recent knowledge</string>
+    <string name="section_vault_health">Vault &amp; privacy posture</string>
+    <string name="vault_encrypted_label">Android Keystore AES-256-GCM active · Cloud backup disabled</string>
+    <string name="vault_suggestions_pending">%1$d suggested link(s) ready for review</string>
+    <string name="review_graph">Open graph</string>
+
+    <!-- Library -->
+    <string name="library_title">Library</string>
+    <string name="library_view_tree">Folder tree</string>
+    <string name="library_view_list">List view</string>
+    <string name="library_unfiled_section">Unfiled (%1$d)</string>
+    <string name="filter_all">All</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="filter_documents">Documents</string>
+    <string name="filter_photos">Photos</string>
+    <string name="new_folder_title">New folder</string>
+    <string name="new_subfolder_title">Subfolder in %1$s</string>
+    <string name="folder_name_hint">Folder name</string>
+    <string name="create">Create</string>
+    <string name="cancel">Cancel</string>
+    <string name="empty_library_title">Your vault is empty</string>
+    <string name="empty_library_desc">Create a Markdown note, upload a PDF or photo, or import a nested folder archive.</string>
+
+    <!-- Editor -->
+    <string name="editor_title_hint">Note title</string>
+    <string name="editor_body_hint">Write in Markdown… use [[Note Title]] to link ideas and #tags to organize.</string>
+    <string name="editor_preview">Preview</string>
+    <string name="editor_edit">Edit</string>
+    <string name="editor_saved">Saved</string>
+    <string name="editor_saving">Saving…</string>
+    <string name="editor_undo">Undo</string>
+    <string name="editor_redo">Redo</string>
+    <string name="editor_analyze">Summarize &amp; Suggest</string>
+    <string name="editor_add_tag">Add tag</string>
+    <string name="editor_folder">Folder</string>
+    <string name="editor_no_folder">Unfiled</string>
+    <string name="editor_delete_confirm_title">Delete note?</string>
+    <string name="editor_delete_confirm_body">This permanently removes the note and its local search index entries.</string>
+    <string name="delete">Delete</string>
+    <string name="ai_summary_title">Summary &amp; Suggestions</string>
+    <string name="ai_suggested_tags">Suggested tags (tap to add)</string>
+    <string name="ai_suggested_links">Suggested links (tap to insert)</string>
+
+    <!-- Search -->
+    <string name="search_title">Hybrid Search</string>
+    <string name="search_hint">Search notes, PDFs, tags…</string>
+    <string name="search_semantic_toggle">Semantic (TF-IDF)</string>
+    <string name="search_lexical_only">Lexical FTS4 only</string>
+    <string name="search_empty_title">No matching sources</string>
+    <string name="search_empty_desc">Try fewer keywords, clear active filters, or import more documents.</string>
+    <string name="search_results_count">%1$d result(s)</string>
+
+    <!-- Assistant -->
+    <string name="assistant_title">Vault Assistant</string>
+    <string name="assistant_mode_offline">Offline Local RAG</string>
+    <string name="assistant_mode_standard">Gemini Hydrogen</string>
+    <string name="assistant_mode_deep">Deep Thinking (Carbon)</string>
+    <string name="assistant_input_hint">Ask a question about your notes…</string>
+    <string name="assistant_send">Send</string>
+    <string name="assistant_clear">Clear chat</string>
+    <string name="assistant_empty_title">Evidence-first Q&amp;A</string>
+    <string name="assistant_empty_desc">Ask anything about your vault. Offline mode keeps 100% of data on-device with exact citations. Switch to Gemini or Deep Thinking only if you opt in.</string>
+    <string name="assistant_thinking">Searching vault &amp; reasoning…</string>
+    <string name="assistant_missing_evidence">Limited or missing local evidence</string>
+    <string name="assistant_sources_label">Verified local sources</string>
+
+    <!-- Cloud Consent -->
+    <string name="cloud_consent_title">Allow opt-in Cloud Gemini?</string>
+    <string name="cloud_consent_body">By default, HustleLab Second Brain works 100% offline. Enabling Gemini sends your question and only the top matching local passages via Firebase AI Logic (App Check protected) to generate a synthesized answer.</string>
+    <string name="cloud_consent_note">Retrieved passages are neutralized against prompt injection. You can revoke consent anytime in Settings.</string>
+    <string name="cloud_consent_allow">Allow opt-in Gemini</string>
+    <string name="cloud_consent_stay_offline">Stay offline</string>
+
+    <!-- Graph -->
+    <string name="graph_title">Knowledge Graph</string>
+    <string name="graph_filter_confirmed">Confirmed</string>
+    <string name="graph_filter_suggested">Suggested</string>
+    <string name="graph_legend_explicit">Confirmed cross-link</string>
+    <string name="graph_legend_suggested">AI-suggested link</string>
+    <string name="graph_confirm_link">Confirm</string>
+    <string name="graph_dismiss_link">Dismiss</string>
+    <string name="graph_open_note">Open note</string>
+    <string name="graph_empty_title">No connections yet</string>
+    <string name="graph_empty_desc">Create cross-links between notes or tap refresh to discover related documents locally.</string>
+    <string name="graph_refresh">Refresh index</string>
+
+    <!-- Settings & Privacy -->
+    <string name="settings_title">Privacy &amp; Settings</string>
+    <string name="settings_section_privacy">Privacy &amp; AI Control</string>
+    <string name="settings_cloud_consent_label">Cloud Gemini opt-in</string>
+    <string name="settings_cloud_consent_desc">Allow sending selected RAG passages only when Gemini mode is chosen.</string>
+    <string name="settings_aicore_label">On-device AICore status</string>
+    <string name="settings_aicore_present">System AICore detected</string>
+    <string name="settings_aicore_absent">Not present · using built-in offline engine</string>
+    <string name="settings_section_security">Vault Security</string>
+    <string name="settings_lock_label">PIN / Biometric vault lock</string>
+    <string name="settings_lock_enable">Set PIN lock</string>
+    <string name="settings_lock_disable">Disable lock</string>
+    <string name="settings_lock_now">Lock vault now</string>
+    <string name="settings_biometric_label">Allow biometric unlock</string>
+    <string name="settings_section_backup">Backup &amp; Portability</string>
+    <string name="settings_export_md">Export portable Markdown (.zip)</string>
+    <string name="settings_export_enc">Create encrypted backup (.hlvault)</string>
+    <string name="settings_restore_enc">Restore encrypted backup (.hlvault)</string>
+    <string name="settings_section_appearance">Appearance &amp; Language</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_lang_system">System</string>
+    <string name="settings_lang_nl">Nederlands</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_section_pro">Pro Unlock (Preview)</string>
+    <string name="settings_pro_desc">Core privacy, encrypted backups, Markdown export, offline search, and data deletion remain free forever. One-time Pro unlock is inactive until Google Play Billing SKUs are configured in Play Console.</string>
+    <string name="settings_section_danger">Complete Data Deletion</string>
+    <string name="settings_wipe_button">Erase entire vault &amp; keys</string>
+    <string name="settings_wipe_title">Permanently erase everything?</string>
+    <string name="settings_wipe_body">This deletes all notes, documents, FTS index, graph links, chat history, preferences, and destroys the Android Keystore master key. This cannot be undone.</string>
+    <string name="passphrase_label">Backup passphrase (min 6 chars)</string>
+    <string name="pin_label">PIN (4–8 digits)</string>
+    <string name="save">Save</string>
+    <string name="confirm">Confirm</string>
+
+    <!-- Lock screen -->
+    <string name="vault_locked_title">Vault Locked</string>
+    <string name="vault_locked_subtitle">Enter your PIN or use biometrics to decrypt your local workspace.</string>
+    <string name="unlock_action">Unlock</string>
+    <string name="unlock_biometric">Use biometrics</string>
+
+    <!-- Daily Focus, Tasks & Quick Capture -->
+    <string name="today_focus_title">Today’s Focus</string>
+    <string name="action_open_daily_note">Open today</string>
+    <string name="action_quick_capture">Quick capture</string>
+    <string name="action_daily_review">Daily review</string>
+    <string name="open_tasks_title">Open tasks (%1$d)</string>
+    <string name="open_tasks_empty">No open checklists yet. Add &quot;- [ ] Task&quot; to any note.</string>
+    <string name="quick_capture_title">Quick Capture</string>
+    <string name="quick_capture_voice">Dictate note</string>
+    <string name="quick_capture_clipboard">Paste clipboard</string>
+    <string name="quick_capture_clipboard_empty">Clipboard is empty.</string>
+    <string name="quick_capture_body_hint">Type, dictate, or paste a link/idea…</string>
+    <string name="quick_capture_tag_hint">Tag (e.g. idea)</string>
+    <string name="voice_unavailable">Speech recognition service is not available on this device.</string>
+
+    <!-- Daily Review & Flashcards -->
+    <string name="review_title">Daily Review</string>
+    <string name="review_recall_section">Rediscover a note</string>
+    <string name="review_another_note">Next note</string>
+    <string name="review_flashcards_section">Active Recall Flashcards</string>
+    <string name="review_show_answer">Show answer</string>
+    <string name="review_again">Review again</string>
+    <string name="review_got_it">Got it</string>
+    <string name="review_stats_label">Mastered %1$d / %2$d reviewed</string>
+    <string name="review_empty_title">Not enough notes for cards yet</string>
+    <string name="review_empty_desc">Add headings, definitions (**Term**: explanation), or longer notes to generate offline flashcards automatically.</string>
+
+    <!-- Editor, Library, Search, Graph, Settings polish -->
+    <string name="editor_remove_photo">Remove photo</string>
+    <string name="editor_dictate">Dictate</string>
+    <string name="rename_folder_title">Rename folder</string>
+    <string name="delete_folder_title">Delete folder?</string>
+    <string name="delete_folder_body">Notes inside this folder will be preserved and moved to Unfiled.</string>
+    <string name="rename">Rename</string>
+    <string name="search_clear_filters">Clear filters</string>
+    <string name="assistant_starter_1">Summarize my key notes</string>
+    <string name="assistant_starter_2">What open tasks do I have?</string>
+    <string name="assistant_starter_3">Find connections about privacy</string>
+    <string name="graph_links_count">%1$d link(s)</string>
+    <string name="graph_reset_view">Center view</string>
+    <string name="graph_list_view">List view</string>
+    <string name="graph_map_view">Graph view</string>
+    <string name="passphrase_helper">Enter at least 6 characters to enable confirm.</string>
+    <string name="pin_helper">Enter 4 to 8 digits.</string>
+</resources>

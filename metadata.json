@@ -1,0 +1,6 @@
+{
+  "name": "HustleLab Second Brain",
+  "description": "A private, offline-first AI knowledge vault with local Markdown notes, FTS search, knowledge graph, encrypted backups, and opt-in Gemini Deep Thinking RAG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

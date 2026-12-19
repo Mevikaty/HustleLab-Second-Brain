@@ -1,0 +1,50 @@
+{
+  "role": "Act as a senior Android architect, AI engineer, UX designer, security engineer and Google Play release engineer.",
+  "objective": "Build a complete production-ready native Android app, not a prototype or web wrapper. Implement, compile, test and fix the project in Google AI Studio Android Build mode.",
+  "app": {
+    "name": "HustleLab Second Brain",
+    "package_id": "nl.hustlelab.secondbrain",
+    "version": "1.0.0",
+    "languages": [
+      "nl-NL",
+      "en-US"
+    ],
+    "concept": "A private, offline-first AI knowledge vault that organizes personal information, finds connections and answers questions with verifiable local sources."
+  },
+  "core_features": [
+    "Create, edit, tag, link and organize Markdown notes, folders and favorites; autosave and undo.",
+    "Import PDF, TXT and Markdown via Android Storage Access Framework; extract and index local text. Support Obsidian vault import and portable Markdown export without modifying original files.",
+    "Local hybrid full-text and semantic search with filters, highlighted matches and source navigation.",
+    "On-device AI: summarize, suggest tags and links, answer questions using local retrieval-augmented generation (RAG); cite exact source documents and passages; acknowledge missing evidence.",
+    "Interactive knowledge graph showing explicit and suggested relationships; distinguish AI suggestions from confirmed links.",
+    "Dashboard, note editor, document library, search, AI assistant, graph and privacy/settings screens.",
+    "Encrypted local backup, restore, export and complete data deletion; no mandatory account or cloud service."
+  ],
+  "architecture": {
+    "stack": "Kotlin, Jetpack Compose, Material 3, MVVM, coroutines/Flow, Room/SQLite with FTS, AndroidX, Gradle Kotlin DSL; stable compatible dependencies.",
+    "ai": "Use supported on-device ML Kit GenAI/AICore capabilities where available. Provide capability detection, an optional licensed local model/embedding provider where feasible, and reliable offline lexical search when AI is unavailable. Never silently send data to cloud or simulate AI features. Make optional model downloads explicit, resumable and integrity-verified.",
+    "storage": "App-private encrypted storage for notes, documents, indexes and AI caches using maintained encryption libraries and Android Keystore-protected keys. Use SAF for user-selected files only; exclude sensitive data from automatic cloud backup.",
+    "performance": "Background indexing via WorkManager, incremental indexing, cancellation, memory/battery limits and graceful low-storage handling. Support phones and tablets; test on Android 16 and supported older devices. Choose minSdk from actual dependencies and target the latest stable SDK meeting Play requirements."
+  },
+  "security_and_privacy": [
+    "Offline core functionality; no telemetry, ads, trackers, mandatory login or remote AI by default. Request only essential permissions and explain them.",
+    "Optional biometric/PIN vault lock, secure key lifecycle, encrypted backups and explicit user consent before external data transfer.",
+    "Treat imported content as untrusted data; mitigate prompt injection, malformed files, oversized imports and unsafe file paths. No embedded secrets; audit dependencies and licenses."
+  ],
+  "ux": "Polished, accessible Material 3 UI, dark/light themes, clear loading/error/empty states, responsive layouts, TalkBack and scalable text. Dutch and English resources. No dead buttons, mock data or placeholder production features.",
+  "monetization": "Free core version; optional one-time Pro unlock for advanced graph and AI features through current Google Play Billing. Core privacy, export and data deletion remain free. Handle entitlement restoration and offline access; do not activate purchases until configured and tested.",
+  "google_play_release": [
+    "Verify current Google Play policies at build/release time: target API, Android App Bundle, 64-bit/16 KB page compatibility where applicable, billing, privacy, Data safety and AI-generated content policies where applicable.",
+    "Generate adaptive launcher icon, 512x512 store icon, 1024x500 feature graphic, screenshots, Dutch/English store descriptions and release notes.",
+    "Provide an accurate privacy policy ready for public HTTPS hosting, data inventory/Data safety answers, content rating guidance and a Play Console submission checklist including developer verification and applicable testing requirements.",
+    "Produce installable test APK, production AAB and complete exportable Android Studio source. Use Play App Signing/upload key workflow; never expose or commit signing credentials. If credentials are missing, identify the exact remaining signing steps.",
+    "Do not publish publicly or claim Play approval without explicit authorization and completed Play Console review."
+  ],
+  "acceptance_tests": [
+    "Build successfully; run lint, unit, instrumentation and UI tests and fix failures.",
+    "With airplane mode enabled and any necessary models already installed, create/import/search/edit notes, use supported local AI, open source citations and export/restore data.",
+    "Verify unsupported AI devices degrade gracefully, no unintended network transfers, vault locking, data deletion, import failures, accessibility, process death and database migrations.",
+    "Report actual test results, unsupported capabilities, remaining blockers and release readiness; never invent successful builds or tests."
+  ],
+  "delivery_instruction": "Start implementation immediately. Prioritize a stable complete v1 over speculative extras. Deliver real working code and build artifacts, not just a plan. Document setup, model requirements, limitations, and remaining manual Play Console steps in README.md."
+}

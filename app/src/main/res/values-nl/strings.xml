@@ -1,0 +1,205 @@
+<resources>
+    <string name="app_name">HustleLab Second Brain</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Kluis</string>
+    <string name="nav_library">Bibliotheek</string>
+    <string name="nav_search">Zoeken</string>
+    <string name="nav_assistant">AI Vraag</string>
+    <string name="nav_graph">Graaf</string>
+    <string name="cd_settings">Privacy en instellingen</string>
+    <string name="cd_back">Terug</string>
+    <string name="cd_new_note">Nieuwe notitie</string>
+
+    <!-- Badges -->
+    <string name="badge_offline_private">Offline · Alleen lokaal</string>
+    <string name="badge_cloud_optin">Gemini Opt-in Actief</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Second Brain</string>
+    <string name="dashboard_subtitle">Privé versleutelde kenniskluis</string>
+    <string name="dashboard_hero_tagline">Orden notities, verbind ideeën en doorzoek geverifieerde lokale bronnen.</string>
+    <string name="stat_notes">Notities</string>
+    <string name="stat_docs">Documenten</string>
+    <string name="stat_links">Links</string>
+    <string name="stat_chunks">Geïndexeerd</string>
+    <string name="action_new_note">Nieuwe notitie</string>
+    <string name="action_import_file">Importeer bestand</string>
+    <string name="action_upload_pdf">PDF uploaden</string>
+    <string name="action_upload_photo">Foto uploaden</string>
+    <string name="action_attach_photo">Foto bijvoegen</string>
+    <string name="action_import_archive">Mappenarchief</string>
+    <string name="action_ask_ai">Vraag kluis</string>
+    <string name="section_recent">Recente kennis</string>
+    <string name="section_vault_health">Kluis &amp; privacystatus</string>
+    <string name="vault_encrypted_label">Android Keystore AES-256-GCM actief · Cloud-back-up uit</string>
+    <string name="vault_suggestions_pending">%1$d voorgestelde link(s) klaar voor controle</string>
+    <string name="review_graph">Open graaf</string>
+
+    <!-- Library -->
+    <string name="library_title">Bibliotheek</string>
+    <string name="library_view_tree">Mappenstructuur</string>
+    <string name="library_view_list">Lijstweergave</string>
+    <string name="library_unfiled_section">Zonder map (%1$d)</string>
+    <string name="filter_all">Alles</string>
+    <string name="filter_favorites">Favorieten</string>
+    <string name="filter_documents">Documenten</string>
+    <string name="filter_photos">Foto’s</string>
+    <string name="new_folder_title">Nieuwe map</string>
+    <string name="new_subfolder_title">Submap in %1$s</string>
+    <string name="folder_name_hint">Mapnaam</string>
+    <string name="create">Aanmaken</string>
+    <string name="cancel">Annuleren</string>
+    <string name="empty_library_title">Je kluis is leeg</string>
+    <string name="empty_library_desc">Maak een Markdown-notitie, upload een PDF of foto, of importeer een volledig mappenarchief.</string>
+
+    <!-- Editor -->
+    <string name="editor_title_hint">Notitietitel</string>
+    <string name="editor_body_hint">Schrijf in Markdown… gebruik [[Notitietitel]] om ideeën te linken en #tags om te ordenen.</string>
+    <string name="editor_preview">Voorbeeld</string>
+    <string name="editor_edit">Bewerk</string>
+    <string name="editor_saved">Opgeslagen</string>
+    <string name="editor_saving">Opslaan…</string>
+    <string name="editor_undo">Ongedaan maken</string>
+    <string name="editor_redo">Opnieuw</string>
+    <string name="editor_analyze">Samenvatten &amp; Suggesties</string>
+    <string name="editor_add_tag">Tag toevoegen</string>
+    <string name="editor_folder">Map</string>
+    <string name="editor_no_folder">Geen map</string>
+    <string name="editor_delete_confirm_title">Notitie verwijderen?</string>
+    <string name="editor_delete_confirm_body">Dit verwijdert de notitie en de lokale zoekindex definitief.</string>
+    <string name="delete">Verwijderen</string>
+    <string name="ai_summary_title">Samenvatting &amp; Suggesties</string>
+    <string name="ai_suggested_tags">Voorgestelde tags (tik om toe te voegen)</string>
+    <string name="ai_suggested_links">Voorgestelde links (tik om in te voegen)</string>
+
+    <!-- Search -->
+    <string name="search_title">Hybride Zoeken</string>
+    <string name="search_hint">Zoek notities, PDF’s, tags…</string>
+    <string name="search_semantic_toggle">Semantisch (TF-IDF)</string>
+    <string name="search_lexical_only">Alleen FTS4 lexicaal</string>
+    <string name="search_empty_title">Geen overeenkomsten</string>
+    <string name="search_empty_desc">Gebruik minder trefwoorden, wis filters of importeer extra documenten.</string>
+    <string name="search_results_count">%1$d resultaat/resultaten</string>
+
+    <!-- Assistant -->
+    <string name="assistant_title">Kluis-assistent</string>
+    <string name="assistant_mode_offline">Offline Lokale RAG</string>
+    <string name="assistant_mode_standard">Gemini Hydrogen</string>
+    <string name="assistant_mode_deep">Deep Thinking (Carbon)</string>
+    <string name="assistant_input_hint">Stel een vraag over je notities…</string>
+    <string name="assistant_send">Verzend</string>
+    <string name="assistant_clear">Wis chat</string>
+    <string name="assistant_empty_title">Antwoorden met bewijs</string>
+    <string name="assistant_empty_desc">Stel vragen over je kluis. Offlinemodus houdt 100% van de data lokaal met exacte bronvermelding. Schakel Gemini of Deep Thinking alleen in met toestemming.</string>
+    <string name="assistant_thinking">Kluis doorzoeken &amp; redeneren…</string>
+    <string name="assistant_missing_evidence">Beperkt of ontbrekend lokaal bewijs</string>
+    <string name="assistant_sources_label">Geverifieerde lokale bronnen</string>
+
+    <!-- Cloud Consent -->
+    <string name="cloud_consent_title">Opt-in Cloud Gemini toestaan?</string>
+    <string name="cloud_consent_body">Standaard werkt HustleLab Second Brain 100% offline. Als je Gemini inschakelt, worden alleen je vraag en de beste lokale bronpassages via Firebase AI Logic (beveiligd met App Check) verzonden voor een samenvattend antwoord.</string>
+    <string name="cloud_consent_note">Opgehaalde passages worden geneutraliseerd tegen prompt injection. Je kunt toestemming altijd intrekken in Instellingen.</string>
+    <string name="cloud_consent_allow">Sta opt-in Gemini toe</string>
+    <string name="cloud_consent_stay_offline">Blijf offline</string>
+
+    <!-- Graph -->
+    <string name="graph_title">Kennisgraaf</string>
+    <string name="graph_filter_confirmed">Bevestigd</string>
+    <string name="graph_filter_suggested">Voorgesteld</string>
+    <string name="graph_legend_explicit">Bevestigde kruisverwijzing</string>
+    <string name="graph_legend_suggested">AI-voorgestelde link</string>
+    <string name="graph_confirm_link">Bevestig</string>
+    <string name="graph_dismiss_link">Negeer</string>
+    <string name="graph_open_note">Open notitie</string>
+    <string name="graph_empty_title">Nog geen verbindingen</string>
+    <string name="graph_empty_desc">Maak kruisverwijzingen tussen notities of tik op vernieuwen om lokaal verbanden te vinden.</string>
+    <string name="graph_refresh">Index vernieuwen</string>
+
+    <!-- Settings & Privacy -->
+    <string name="settings_title">Privacy &amp; Instellingen</string>
+    <string name="settings_section_privacy">Privacy &amp; AI-controle</string>
+    <string name="settings_cloud_consent_label">Cloud Gemini opt-in</string>
+    <string name="settings_cloud_consent_desc">Sta het verzenden van geselecteerde RAG-passages alleen toe in Geminimodus.</string>
+    <string name="settings_aicore_label">On-device AICore-status</string>
+    <string name="settings_aicore_present">Systeem AICore gedetecteerd</string>
+    <string name="settings_aicore_absent">Niet aanwezig · ingebouwde offlinemotor actief</string>
+    <string name="settings_section_security">Kluisbeveiliging</string>
+    <string name="settings_lock_label">PIN / Biometrisch kluisslot</string>
+    <string name="settings_lock_enable">Stel pincode in</string>
+    <string name="settings_lock_disable">Slot uitschakelen</string>
+    <string name="settings_lock_now">Vergrendel nu</string>
+    <string name="settings_biometric_label">Biometrisch ontgrendelen toestaan</string>
+    <string name="settings_section_backup">Back-up &amp; Export</string>
+    <string name="settings_export_md">Exporteer draagbare Markdown (.zip)</string>
+    <string name="settings_export_enc">Maak versleutelde back-up (.hlvault)</string>
+    <string name="settings_restore_enc">Herstel versleutelde back-up (.hlvault)</string>
+    <string name="settings_section_appearance">Weergave &amp; Taal</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_theme_light">Licht</string>
+    <string name="settings_theme_system">Systeem</string>
+    <string name="settings_lang_system">Systeem</string>
+    <string name="settings_lang_nl">Nederlands</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_section_pro">Pro-ontgrendeling (Voorbeeld)</string>
+    <string name="settings_pro_desc">Privacy, versleutelde back-ups, Markdown-export, offline zoeken en gegevens wissen blijven altijd gratis. Eenmalige Pro-ontgrendeling wordt pas geactiveerd zodra Google Play Billing is ingesteld.</string>
+    <string name="settings_section_danger">Volledig gegevens wissen</string>
+    <string name="settings_wipe_button">Wis volledige kluis &amp; sleutels</string>
+    <string name="settings_wipe_title">Alles definitief wissen?</string>
+    <string name="settings_wipe_body">Dit verwijdert alle notities, documenten, FTS-index, links, chatgeschiedenis, voorkeuren en vernietigt de Android Keystore-hoofdsleutel. Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="passphrase_label">Back-upwachtwoord (min. 6 tekens)</string>
+    <string name="pin_label">Pincode (4–8 cijfers)</string>
+    <string name="save">Opslaan</string>
+    <string name="confirm">Bevestig</string>
+
+    <!-- Lock screen -->
+    <string name="vault_locked_title">Kluis vergrendeld</string>
+    <string name="vault_locked_subtitle">Voer je pincode in of gebruik biometrie om je lokale werkruimte te ontsleutelen.</string>
+    <string name="unlock_action">Ontgrendel</string>
+    <string name="unlock_biometric">Gebruik biometrie</string>
+
+    <!-- Dagelijkse focus, taken & snelvangst -->
+    <string name="today_focus_title">Focus van vandaag</string>
+    <string name="action_open_daily_note">Open vandaag</string>
+    <string name="action_quick_capture">Snelvangst</string>
+    <string name="action_daily_review">Herhaal &amp; leer</string>
+    <string name="open_tasks_title">Openstaande taken (%1$d)</string>
+    <string name="open_tasks_empty">Nog geen open taken. Voeg &quot;- [ ] Taak&quot; toe aan een notitie.</string>
+    <string name="quick_capture_title">Snelvangst</string>
+    <string name="quick_capture_voice">Spreek in</string>
+    <string name="quick_capture_clipboard">Plak klembord</string>
+    <string name="quick_capture_clipboard_empty">Klembord is leeg.</string>
+    <string name="quick_capture_body_hint">Typ, dicteer of plak een link of idee…</string>
+    <string name="quick_capture_tag_hint">Tag (bijv. idee)</string>
+    <string name="voice_unavailable">Spraakherkenning is op dit apparaat niet beschikbaar.</string>
+
+    <!-- Dagelijkse herhaling & flashcards -->
+    <string name="review_title">Herhaal &amp; Leer</string>
+    <string name="review_recall_section">Herontdek een notitie</string>
+    <string name="review_another_note">Volgende notitie</string>
+    <string name="review_flashcards_section">Actief Herhalen Flashcards</string>
+    <string name="review_show_answer">Toon antwoord</string>
+    <string name="review_again">Opnieuw</string>
+    <string name="review_got_it">Weet ik</string>
+    <string name="review_stats_label">Beheerst: %1$d / %2$d geoefend</string>
+    <string name="review_empty_title">Nog te weinig notities voor kaarten</string>
+    <string name="review_empty_desc">Voeg kopjes, definities (**Term**: uitleg) of langere notities toe om automatisch offline flashcards te maken.</string>
+
+    <!-- Editor, Bibliotheek, Zoeken, Graaf & Instellingen -->
+    <string name="editor_remove_photo">Verwijder foto</string>
+    <string name="editor_dictate">Dicteer</string>
+    <string name="rename_folder_title">Map hernoemen</string>
+    <string name="delete_folder_title">Map verwijderen?</string>
+    <string name="delete_folder_body">Notities in deze map blijven bewaard en gaan naar Zonder map.</string>
+    <string name="rename">Hernoem</string>
+    <string name="search_clear_filters">Wis filters</string>
+    <string name="assistant_starter_1">Vat mijn belangrijkste notities samen</string>
+    <string name="assistant_starter_2">Welke open taken heb ik nog?</string>
+    <string name="assistant_starter_3">Zoek verbanden over privacy</string>
+    <string name="graph_links_count">%1$d verbinding(en)</string>
+    <string name="graph_reset_view">Centreer weergave</string>
+    <string name="graph_list_view">Lijstweergave</string>
+    <string name="graph_map_view">Graafweergave</string>
+    <string name="passphrase_helper">Voer minimaal 6 tekens in om te bevestigen.</string>
+    <string name="pin_helper">Voer 4 tot 8 cijfers in.</string>
+</resources>
